@@ -1,6 +1,6 @@
 # Final Project
 
-Proyek ini merupakan hasil akhir dari program Artificial Intelligence Hacktiv8. 
+Proyek ini merupakan hasil akhir dari program AI Productivity and AI API Integration for Developers - Wave 3 - Hacktiv8. 
 
 ## Struktur Folder
 - `src/` : Berisi file JavaScript utama
